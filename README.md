@@ -75,8 +75,4 @@
   </a>
 </div>
 
-###
 
-<img src="https://raw.githubusercontent.com/Rishiraj029/Rishiraj029/output/snake.svg" alt="Snake animation" />
-
-###
