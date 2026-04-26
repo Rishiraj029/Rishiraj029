@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Hi, my name is Rishiraj Singh and I'm a full-stack developer from Jodhpur, India.</p>
+<p align="left">Hi, my name is Rishiraj Singh and I'm a full-stack developer from India.</p>
 
 ###
 
